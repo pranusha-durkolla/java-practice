@@ -1,0 +1,45 @@
+import java.util.Scanner;
+class binary_to_decimal
+{
+	public static void main(String[] args) 
+	{
+		Scanner sc=new Scanner(System.in);
+		System.out.println("enter binary number");
+int binary=sc.nextInt();//25
+int sum=0;
+int power=0;
+	
+		while(binary>0)
+		{
+			int ld=binary%10;//1100
+			int count=0;
+			if(ld==0)
+			{
+				count++;
+				System.out.println(count);
+			}
+			
+
+				
+			if(ld==1)
+			{
+				int expo=1;
+				count++;
+				for(int i=1;i<=power;i++)
+				{
+					expo=expo*2;
+					
+				}
+				sum=sum+expo;
+				System.out.println(count);
+			}
+			
+			power++;
+			binary=binary/10;
+		}
+		
+System.out.println(power);
+		System.out.println(sum);
+		
+	}
+}
